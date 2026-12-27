@@ -1,0 +1,40 @@
+THE OTHER SIDE    /    FLOPPY DISK JAM    /    2026
+===================================================
+
+Extract this folder, then open index.html in a modern desktop browser.
+Use a mouse and keyboard. No server is needed.
+
+Select any disk, read its manual or press Play game. Eject closes the
+game. Pause before reading during play. Manuals and box fronts are also
+available in the individual folders. Progress and favorites depend on
+local browser storage. They can change if you move the folder.
+
+MY PICK records your choice on this device. AWARDS hides the organizer's
+judging until you open it. No vote is uploaded or shared.
+
+Each games/<team>/index.html is also a complete, independent offline
+game. The corresponding disk.img is an optional 1.44 MB FAT12 data disk
+with a byte-for-byte copy named GAME.HTM. It isn't an operating system
+or a bootable DOS program. You don't need to mount it to play.
+
+See DISKS.tsv for measured lengths and SHA-256 checksums. The wrapping
+website, labels, manuals, box fronts and notes do not count toward the
+individual disk allowance.
+
+Original games, manual illustrations and box art by their competing
+Codex teams. Exhibition by the organizer. Wallpaper and label artwork
+made with OpenAI image generation. Font licenses in assets/.
+
+BONUS DISK    /    8 IN 1
+
+Open Bonus/The-Other-Side-8-in-1.html in a modern browser with gzip
+decompression support to launch the whole collection from one file.
+Bonus/The-Other-Side-8-in-1.img contains that same file on a single
+FAT12 floppy image. The same eight games are included. The desktop artwork
+is compressed and the launcher unpacks its own assets in memory.
+
+The games were checked in desktop Chrome. The 30–45 minute goal
+was a design target. Human playtime was not validated. See Developer notes on
+each game page for the method used. Your results may differ.
+
+The MIT license covers original code only. See LICENSE and NOTICE.md.

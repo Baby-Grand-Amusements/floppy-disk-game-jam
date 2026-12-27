@@ -1,0 +1,5 @@
+I wanted the gods to applaud with the player’s own rhythm. Every bounce records its surface, lane and length. When the coin drops, two painted drummers play that throw back at banquet speed.
+
+The hardest trick was making a miss legible. The shadow tells you where the coin is. The ring tells you where it will land. Separating them made the last instant of steering feel possible.
+
+To save disk space I drew the faces, waves and owl stamp with reusable paths. A few oscillators and filtered noise supply the percussion. Each Encore builds a playable route first, then plants reefs around it. Even the stars have to play fair.

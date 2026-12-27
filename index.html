@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151638">
+<title>The Other Side • Floppy Disk Jam</title>
+<meta name="description" content="Eight independently built games. Each one fits on a single 3½-inch floppy disk.">
+<link rel="icon" href="assets/disk.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="bar">
+<a href="#library" class="brand"><img src="assets/disk.svg" alt="" width="28" height="28">Floppy Disk Jam</a>
+<nav aria-label="Exhibition">
+<a href="#library" data-icon="folder">Library</a>
+<a href="#diary" data-icon="book">Jam log</a>
+<a href="#awards" data-icon="cup">Awards</a>
+<a href="#vote" data-icon="star" id="myPick">My pick</a>
+</nav>
+<div class="tray"><button id="audio" title="Toggle interface sounds" aria-label="Interface sounds" aria-pressed="true"></button><time id="clock"></time></div>
+</div></header>
+<main id="library">
+<div class="hero">
+<div class="intro">
+<div class="kicker"><span></span> 2026 GAME JAM <span></span></div>
+<h1>The Other Side</h1>
+<p>Eight games. One theme. One floppy disk per game.</p>
+</div>
+</div>
+<div class="window library">
+<div class="title"><img src="assets/disk.svg" alt="" width="23" height="23"><h2>Game Library</h2><div class="stripes"></div><button id="size" aria-label="Toggle library size" title="Toggle library size"></button></div>
+<div class="toolbar">
+<span class="path" data-icon="folder">A:&#92;GAMES</span>
+<button class="classic" id="lucky" data-icon="dice">Surprise me</button>
+<div class="group"><button id="grid" class="classic" title="Disk view" aria-label="Disk view" aria-pressed="true"></button><button id="list" class="classic" title="List view" aria-label="List view" aria-pressed="false"></button></div>
+</div>
+<div class="well"><div id="disks"></div></div>
+<div class="foot"><span id="status" aria-live="polite">8 disks</span><span>1.44 MB per disk</span><span class="grip"></span></div>
+</div>
+</main>
+<footer><span>Floppy Disk Jam &nbsp;© 2026</span><a class="download" download href="downloads/The-Other-Side-8-in-1.html">↓ Get all 8 games</a><button id="info" data-icon="info">About this collection</button></footer>
+<dialog class="window" id="panel" aria-labelledby="caption"><div class="title"><img src="assets/disk.svg" width="23" height="23" alt=""><h2 id="caption">Disk</h2><div class="stripes"></div><button id="close" aria-label="Close"></button></div>
+<div id="inside"></div></dialog>
+<dialog id="player" aria-labelledby="running">
+<div class="controls"><button id="eject" class="classic" data-icon="eject">Eject</button><b id="running"></b><button id="guide" class="classic" data-icon="book">Manual</button><button id="reload" title="Reboot game" aria-label="Reboot game" class="classic"></button><button id="full" class="classic" title="Full screen" aria-label="Full screen"></button></div>
+<div id="screen"></div>
+</dialog>
+</body>
+</html>

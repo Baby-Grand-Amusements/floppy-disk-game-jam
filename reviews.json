@@ -1,0 +1,130 @@
+{
+  "Halftone": {
+    "keys": "Follow the glowing holes to sew. Space inspects the other face for free. Z undoes a stitch, H offers a hint and M opens the quilt.",
+    "verdict": "Three stitches got Pip to the bell. By High Water, I was looking at three mice, three stars and a route that took 25 stitches to perfect. The back of the hoop turned planning my next move into a puzzle of its own. The gold thread on dark cloth makes that change of perspective feel magical.",
+    "tune": "When a move tangles a route several stitches later, I’d love a replay that shows where the rescue started to go wrong.",
+    "score": [
+      24,
+      18,
+      14,
+      10,
+      10,
+      10,
+      5,
+      4
+    ],
+    "pace": "Twelve hoops and three bonus challenges took 208 stitches on tested perfect routes. The team’s 30–45 minute estimate assumes 7–10 seconds of thought per move, some wrong turns and the bonus boards. A full guide can bring the time down sharply."
+  },
+  "Apricot": {
+    "keys": "Hold the arrows to tilt both sides. Click to make a dent, right-click to smooth it. Z rewinds. Try holding Right on the first course.",
+    "verdict": "I got a perfect pair on the first tin and promptly pinned Red just outside her cap on the second. A bowl for one bug is a hill for the other. That rule stayed interesting right up to the sugar walls and magnets of the last Plum course.",
+    "tune": "The fastest routes are very short. I’d bring more of the two-bug coordination challenges into the main path earlier.",
+    "score": [
+      23,
+      16,
+      14,
+      10,
+      10,
+      9,
+      5,
+      4
+    ],
+    "pace": "Known routes for 24 courses took 6:42 of simulated movement. The team estimates 30–45 minutes including planning, precise aiming, retries and the six bonus challenges."
+  },
+  "Spindle": {
+    "keys": "Point to steer. Hold the mouse button to dive and release when the aiming ring turns gold. Aim the flung ships at red sails. P pauses.",
+    "verdict": "My first fling knocked the flagship down from ten to four. My second sent a ship past it, and now I had fewer ropes. I love that getting harpooned can feel like finding ammunition. Black Tide makes you prove you really can aim a thrown ship.",
+    "tune": "Give the different kinds of small ships more distinct silhouettes. It’s hard to identify the best one to grab during a crowded turn.",
+    "score": [
+      23,
+      18,
+      15,
+      10,
+      9,
+      8,
+      5,
+      4
+    ],
+    "pace": "A simulated pilot with imperfect aim took 39:35 to tackle both tides, including six retries. The regular campaign alone is considerably shorter."
+  },
+  "Lobster": {
+    "keys": "Enter twice to race. Roll with Left and Right. Hold both to brace. Collect a gold fare and reach the ferry in 90 seconds. G opens the garage.",
+    "verdict": "I rolled too far, lurched across a boost strip and went from fourth to third with a skeleton rattling around in the box. Steering a body inside the vehicle is a fantastic physical joke. Few games get so much personality out of a pair of arrow keys.",
+    "tune": "Rolling back after a big swing is the hardest part to learn. A ghost showing one clean corner before the first race would help.",
+    "score": [
+      24,
+      18,
+      14,
+      10,
+      10,
+      9,
+      4,
+      4
+    ],
+    "pace": "An accelerated driver finished all 27 day, night and dawn races in 29 minutes of road time. Getting all 81 skulls took 30:12 including a replay. Menus, countdowns and human retries add time."
+  },
+  "Nightjar": {
+    "keys": "Play Cup teaches the moves. Drag behind the fish, aim and release to blow it right. Fire from your moving gold band for a thunderclap.",
+    "verdict": "Timing a shot on the traveling gold star felt great. Minnow Pier taught me to aim for the goal, then the orbiting rocks in the Caldera made me think about where the fish would be two rebounds later. Local two-player play gives this one an unusually long life.",
+    "tune": "On a busy pitch the fish, the moving wave and the enemy windup all want my eyes at once. I’d put a tiny warning on the fish as a counter-gust builds.",
+    "score": [
+      22,
+      18,
+      14,
+      9,
+      9,
+      8,
+      4,
+      5
+    ],
+    "pace": "The cup, night league and trials have 44:55 of regulation time together. A moderately accurate simulation averaged just over 34 minutes for one attempt per ground across the two leagues. Early wins can cut that sharply."
+  },
+  "Button": {
+    "keys": "Enter the ring. Call moves with 1–4. When a rival learns your signal, press X and pick two calls to swap. H opens the guide.",
+    "verdict": "I whistled twice, swapped my whistle for a hook and watched Pip walk straight into a 9–0 trap. By the last bout Rex was reading my feet. The pause before each exchange leaves exactly enough room to feel clever or to talk yourself into a terrible decision.",
+    "tune": "I’d like a ringside replay of the last exchange on demand. The cards change quickly after a punch, and the reason a clever call failed can disappear with them.",
+    "score": [
+      24,
+      18,
+      15,
+      9,
+      9,
+      10,
+      5,
+      4
+    ],
+    "pace": "The team’s scripted climb took 332 exchanges in eight fights. Allowing 4–5 seconds per exchange plus the 25 corner breaks, scouting and results screens suggests 31–40 minutes. Quick calls shorten the run."
+  },
+  "Kestrel": {
+    "keys": "Press Space to throw. At the gold ring use Z for a short skim or X for a vault. Steer with Up and Down. T turns on step mode.",
+    "verdict": "Three clean skims into the first cup made the coin feel like a percussion instrument. The reef on the second request taught me to change the beat. I loved the way the gold arc and the terracotta silhouettes turn a shot into a little animated vase painting.",
+    "tune": "The jump from step-by-step lessons to live timing deserves a practice tempo in between. Experienced players can burn through the early requests very quickly.",
+    "score": [
+      21,
+      16,
+      13,
+      9,
+      10,
+      9,
+      4,
+      5
+    ],
+    "pace": "Perfect flight across 36 requests and the first 12 Encores lasts about 5:18. The team estimates 31–43 minutes with planning, misses and retries. Step mode and guides can shorten the learning curve."
+  },
+  "Marble": {
+    "keys": "Go on air. Hold 1 and tap Space to loop your voice, then release 1. Hold the little orange newt to call Sal. Move the loop once the last car clears.",
+    "verdict": "I taped the first bridge announcement and started calling a stranded hatchling. Then the train needed the next span, and I had to decide when I could safely record over my own voice. That decision comes back with fog, ferries and power cuts on the final broadcast. It’s a terrific job to invent for a player.",
+    "tune": "The late broadcasts divide attention across a very wide skyline. I’d add a stronger cue at the edge of the console for a service about to stall.",
+    "score": [
+      24,
+      20,
+      15,
+      10,
+      10,
+      9,
+      5,
+      4
+    ],
+    "pace": "The final accelerated test covered 12 districts, 129 services and 102 hatchlings in 31:30 of simulated district time. Reading, retries and overtime are extra."
+  }
+}
