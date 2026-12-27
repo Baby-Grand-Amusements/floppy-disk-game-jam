@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backstitch • The sewing kit</title>
+<style>
+*{box-sizing:border-box}
+:root{--red:#a13321;--ink:#173345;--gold:#f6c777;--cream:#fff0cf}
+body{margin:0;background-color:#112d3d;color:var(--ink);font:16px/1.47 "Avenir Next","Trebuchet MS",sans-serif}
+main{max-width:850px;margin:auto;background:#fff0d0;background-image:repeating-linear-gradient(90deg,#d2823c0b 0 1px,transparent 1px 4px),repeating-linear-gradient(0deg,#73381509 0 1px,transparent 1px 4px);box-shadow:0 0 25px #00122270}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+svg{display:block;width:100%}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.09}
+h1{font-size:clamp(46px,10vw,83px);font-style:italic;letter-spacing:-.06em;text-shadow:1px 4px #8b4c2d}
+h2{font-size:30px;letter-spacing:-.025em;margin-bottom:12px}
+h3{font-size:20px;color:var(--red);margin:13px 0 6px}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#183e4a;color:var(--cream);padding:30px 6%;outline:2px dashed #e8c086;outline-offset:-11px}
+header svg{width:29%;flex-shrink:0}
+header p{max-width:450px;font-size:17px;line-height:1.35;margin-top:14px}
+small{display:block;text-transform:uppercase;letter-spacing:.2em;font-size:12px;font-weight:bold;color:var(--gold)}
+section{padding:26px 5.8% 0}
+section+section{margin-top:24px;border-top:2px dashed #bf9065}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+figure svg{outline:1.6px dashed #fff3c6;outline-offset:-7px;border-radius:11px;box-shadow:0 4px #aa734f}
+figcaption{font-size:15px}
+.tip{margin-top:20px;padding:12px 18px;border-radius:8px;background:#f2d8ac;line-height:1.4}
+b,strong{color:var(--red)}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px}
+dl div{display:flex;gap:8px}
+dt{width:103px;flex-shrink:0}
+kbd{display:inline-block;background:#234752;color:#fff1ce;padding:1px 7px;border-radius:5px;border-bottom:2px solid #102537;font:bold 14px/1.48 "Trebuchet MS",sans-serif}
+.part{margin-top:24px;padding:28px 5.8% 0}
+.part small{color:var(--red);margin-bottom:7px}
+.kit article{display:flex;align-items:center;gap:16px;padding:11px 0}
+.kit article+article{border-top:1px dotted #aa784c}
+.kit svg{width:85px;background:#1e4555;border-radius:50%;flex-shrink:0}
+.kit h3{margin:0 0 5px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.duo h3{margin-top:0}
+footer{margin-top:24px;padding:26px 5.8%;background:#163846;color:var(--cream)}
+footer p{font-family:Georgia,serif;font-size:17px;margin-top:12px}
+footer small:last-child{text-align:center;margin-top:18px}
+@media(max-width:620px){
+ header{padding:24px 6%;position:relative}
+ header svg{position:absolute;right:5%;top:26px;width:21%}
+ header small{max-width:72%;font-size:10px}
+ header h1{font-size:11.9vw}
+ .grid,dl,.duo{grid-template-columns:1fr}
+ figure{display:flex;align-items:center;gap:13px}
+ figure svg{width:43%;flex-shrink:0}
+ .kit svg{width:61px}
+ .kit article{gap:12px}
+ h2{font-size:26px}
+ h3{font-size:18px;margin-top:0}
+}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:white;font-size:10pt;line-height:1.3}
+ header p,figcaption,footer p{font-size:10pt;line-height:1.3}
+ .tip{padding:8px 13px;margin-top:14px}
+ h2{font-size:24px}
+ h3{margin-top:9px}
+ .grid figure svg{height:158px}
+ section{padding-inline:4%}
+ header h1{font-size:59px}
+ header svg{max-width:137px}
+ .kit article{padding:8px 0}
+ dl{gap:5px 18px}
+ main{box-shadow:none}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .part{break-before:page;margin-top:0}
+ section{padding-top:16px}
+ section+section{margin-top:15px}
+ header{padding-block:18px}
+ header svg{width:25%}
+ figure{break-inside:avoid}
+}
+</style>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffe6a5"/><stop offset=".65" stop-color="#f8a663"/><stop offset="1" stop-color="#c45437"/></linearGradient>
+<linearGradient id="fur" x2=".5" y2="1"><stop stop-color="#fff9d4"/><stop offset="1" stop-color="#eac088"/></linearGradient>
+<linearGradient id="metal" x2=".13" y2=".91"><stop stop-color="#8a4929"/><stop offset=".22" stop-color="#efac4f"/><stop offset=".4" stop-color="#ffe79e"/><stop offset=".65" stop-color="#d38a36"/><stop offset="1" stop-color="#ffd071"/></linearGradient>
+<radialGradient id="blue"><stop stop-color="#396066"/><stop offset="1" stop-color="#0b2538"/></radialGradient>
+<pattern id="linen" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1h4M1 2v2" stroke="#fff7d2" stroke-opacity=".12" stroke-width=".75"/><path d="M0 3h4M3 0v3" stroke="#231c26" stroke-opacity=".16" stroke-width=".7"/></pattern>
+<pattern id="cross" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M1 1l5 5M1 6L6 1" stroke="#ffdb9f" opacity=".42" stroke-width="1.6"/></pattern>
+<clipPath id="skyline"><circle cx="300" cy="428" r="246"/></clipPath>
+<g id="star" fill="#ffce50" stroke="#6c3925" stroke-width="2.3">
+<path d="M0 -21 6 -7 21 -5 10 5 13 19 0 12 -13 19 -10 5 -21 -5 -6 -7Z"/>
+<path d="M-14 -3 -3 -4 0 -14 3 -1 -7 7Z" fill="#fff1b5" stroke="none"/></g>
+<path id="glint" d="M0 -13Q2 -1 10 0Q2 1 0 13Q-2 1 -10 0Q-2 -1 0 -13" fill="#fff8d7"/>
+<g id="leaf"><path d="M0 0Q-18 -21 0 -43Q18 -21 0 0" fill="#66a387" stroke="#173d43" stroke-width="1.5"/><path d="M0 -4V-35" stroke="#f7d58b" stroke-width="1.6" stroke-dasharray="4 4"/></g>
+<g id="spray"><path d="M0 0Q-1 -68 31 -129" fill="none" stroke="#edb961" stroke-width="2.3"/>
+<use href="#leaf" transform="translate(0 -10) rotate(-42) scale(1)"/><use href="#leaf" transform="translate(0.42 -25) rotate(66) scale(0.954)"/><use href="#leaf" transform="translate(1.68 -40) rotate(-42) scale(0.908)"/><use href="#leaf" transform="translate(3.78 -55) rotate(66) scale(0.862)"/><use href="#leaf" transform="translate(6.72 -70) rotate(-42) scale(0.8160000000000001)"/><use href="#leaf" transform="translate(10.5 -85) rotate(66) scale(0.77)"/><use href="#leaf" transform="translate(15.12 -100) rotate(-42) scale(0.724)"/><use href="#leaf" transform="translate(20.58 -115) rotate(66) scale(0.6779999999999999)"/>
+<circle cx="32" cy="-128" r="7.7" fill="#cf4a35"/><circle cx="30" cy="-131" r="2.8" fill="#ffce7f"/></g>
+<g id="flower"><ellipse cy="-12" rx="6" ry="12" fill="#ee6742" stroke="#932e29" stroke-width="1" transform="rotate(0)"/><ellipse cy="-12" rx="6" ry="12" fill="#ee6742" stroke="#932e29" stroke-width="1" transform="rotate(51.42857142857143)"/><ellipse cy="-12" rx="6" ry="12" fill="#ee6742" stroke="#932e29" stroke-width="1" transform="rotate(102.85714285714286)"/><ellipse cy="-12" rx="6" ry="12" fill="#ee6742" stroke="#932e29" stroke-width="1" transform="rotate(154.28571428571428)"/><ellipse cy="-12" rx="6" ry="12" fill="#ee6742" stroke="#932e29" stroke-width="1" transform="rotate(205.71428571428572)"/><ellipse cy="-12" rx="6" ry="12" fill="#ee6742" stroke="#932e29" stroke-width="1" transform="rotate(257.14285714285717)"/><ellipse cy="-12" rx="6" ry="12" fill="#ee6742" stroke="#932e29" stroke-width="1" transform="rotate(308.57142857142856)"/>
+<circle r="8" fill="#f7b450" stroke="#873522" stroke-width="2"/><circle r="3" fill="#ffedaf"/></g>
+<g id="cottage" stroke="#5e3628" stroke-width="2">
+<path d="M-25 -43h50V0h-50Z" fill="#ffdc8d"/><path d="M10 -68h9v25h-9Z" fill="#d3623f"/>
+<path d="M-32 -38l27 -32h17l20 32Z" fill="#b63b2a"/>
+<path d="M-19 -48h41m-30 -9h21" stroke="#ffbd70" stroke-dasharray="4 4"/>
+<path d="M-25 -39l20 -29 17 29v38h-37Z" fill="#ffe5a8"/>
+<path d="M-30 -37 -6 -71 16 -37" fill="none" stroke="#633125" stroke-width="5"/>
+<rect x="-13" y="-22" width="14" height="22" rx="4" fill="#924127"/>
+<path d="M-10 -45h9v13h-9Z M12 -27h9v13h-9Z" fill="#fff59e"/>
+<path d="M-6 -45v13M-10 -39h9M16 -27v13M12 -21h9"/>
+</g>
+<g id="bell" stroke="#4c2a20" stroke-width="3">
+<circle cy="-32" r="8" fill="none" stroke-width="4"/>
+<circle cy="25" r="8" fill="#d46b28"/>
+<path d="M-32 16C-12 -1 -28 -27 0 -27S12 -1 32 16Z" fill="url(#metal)"/>
+<rect x="-31" y="14" width="62" height="10" rx="5" fill="#ffc343"/>
+<path d="M-14 5q1 -15 6 -22" stroke="#fff2b0" stroke-width="5" fill="none"/>
+<path d="M0 -32Q-28 -51 -29 -36Q-26 -20 -3 -29L-17 -15L-8 -16L0 -27L20 -13L9 -28Q34 -21 28 -40Q21 -50 0 -32" fill="#de422c"/>
+<circle cy="-31" r="5" fill="#ed5b32"/></g>
+<g id="pip" stroke="#432b28" stroke-width="5">
+<!-- tail and rear foot -->
+<path id="tail" d="M-29 18C-107 50 -161 17 -142 -22C-128 -51 -95 -33 -109 -15Q-116 -6 -125 -15" fill="none"/>
+<path d="M-29 18C-107 50 -161 17 -142 -22C-128 -51 -95 -33 -109 -15Q-116 -6 -125 -15" fill="none" stroke-opacity="1" stroke-width="13"/><path d="M-29 18C-107 50 -161 17 -142 -22C-128 -51 -95 -33 -109 -15Q-116 -6 -125 -15" fill="none" stroke-opacity="1" stroke="#ee9774" stroke-width="7"/>
+<path d="M-22 20Q-48 40 -61 48Q-81 54 -67 62Q-55 69 -35 58L-2 43Z" fill="#ec976e"/>
+<!-- coat -->
+<path d="M-3 -60C-62 -44 -81 30 -20 43Q50 55 46 -31Z" fill="url(#fur)"/>
+<path d="M8 -25Q-15 21 13 32Q44 23 39 -14" fill="#fff7d6" stroke="none"/>
+<path d="M-14 40Q6 35 17 49Q30 44 36 49Q47 58 20 65Q0 63 -13 50" fill="#f1a07d"/>
+<path d="M21 -16Q49 -44 68 -36Q79 -20 56 -16L32 -4" fill="#efa278"/>
+<path d="M-42 6Q-41 21 -29 26" fill="none" stroke="#be8353" stroke-width="3" stroke-dasharray="5 5"/>
+<!-- scarf tails -->
+<path d="M-8 -43C-69 -93 -68 -13 -145 -78L-139 -54L-155 -50C-93 4 -65 -65 -9 -25Z" fill="#d43829"/>
+<path d="M-17 -41Q-67 -62 -85 -24L-74 -24L-79 -10Q-37 -33 -16 -20" fill="#b32726"/>
+<path d="M-140 -53C-91 -8 -62 -75 -15 -35" fill="none" stroke="#ffa56c" stroke-width="3" stroke-dasharray="6 6"/>
+<!-- far ear and face -->
+<circle cx="38" cy="-110" r="28" fill="#f4cb90"/>
+<circle cx="38" cy="-110" r="18" fill="#f19a79" stroke-width="2"/>
+<path d="M-24 -76C-13 -130 51 -133 81 -95L104 -80Q112 -72 98 -59Q70 -37 36 -34Q-21 -24 -24 -76Z" fill="url(#fur)"/>
+<path d="M-3 -48Q65 -46 98 -78Q112 -68 89 -57Q32 -21 -3 -48Z" fill="#fff7d2" stroke="none"/>
+<circle cx="-22" cy="-106" r="41" fill="#fff1c5"/><circle cx="-22" cy="-106" r="30" fill="#f29a7d" stroke="#c87855" stroke-width="2"/>
+<path d="M-44 -105Q-41 -127 -20 -128" stroke="#ffc097" stroke-width="4" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="51" cy="-87" rx="9" ry="12" fill="#332421" stroke-width="1"/>
+<circle cx="54" cy="-92" r="3.6" fill="#fff" stroke="none"/>
+<ellipse cx="33" cy="-68" rx="13" ry="9" fill="#f49c7d" stroke="none"/>
+<path d="M59 -61Q68 -52 79 -63M76 -66L120 -61M78 -69L117 -76" fill="none" stroke-width="2.6"/>
+<ellipse cx="103" cy="-80" rx="8" ry="7" fill="#502d29"/>
+<path d="M-19 -55Q-1 -32 43 -40L44 -23Q1 -12 -27 -40Z" fill="#d93828"/>
+<path d="M-16 -44Q11 -25 39 -33" stroke="#ffcb75" stroke-width="3" stroke-dasharray="3 5" fill="none"/>
+<!-- needle -->
+<path d="M22 28Q10 46 26 43L177 -127Z" fill="url(#metal)" stroke-width="2.5"/>
+<path d="M27 34L46 13" stroke-width="3"/>
+<path d="M-5 -3Q4 6 20 2Q30 -11 40 -5Q55 7 38 15Q5 29 -7 13" fill="#f6aa7c" stroke-width="4"/>
+<path d="M33 2l3 6M40 0l4 6" stroke-width="2.2"/>
+</g>
+</defs></svg>
+<main>
+<header><div><small>Team Halftone &nbsp; / &nbsp; Field guide</small><h1>Backstitch</h1><p>Floodwater has swallowed the streets. Guide Pip and the other mice across the rooftops to the bells. Your needle passes through the cloth with every stitch.</p></div>
+<svg viewBox="0 0 220 220" aria-label="Pip and the golden needle" role="img"><circle cx="110" cy="110" r="106" fill="url(#sky)" stroke="#ffce75" stroke-width="5"/><circle cx="110" cy="110" r="98" stroke="#b24d2f" stroke-dasharray="5 6" stroke-width="2" fill="none"/><use href="#pip" transform="translate(106 134) rotate(-7) scale(0.66)"/><use href="#star" transform="translate(144 172) rotate(0) scale(0.66)"/><use href="#flower" transform="translate(46 55) rotate(0) scale(0.47)"/><use href="#glint" transform="translate(151 51) rotate(0) scale(0.72)"/></svg></header>
+<section><h2>The first three stitches</h2><div class="grid">
+<figure><svg viewBox="-9 -12 250 206" role="img" aria-label="Red bridge carries Pip from bottom centre to middle left.">
+ <rect x="-9" y="-12" width="250" height="206" fill="#ffdc97"/>
+ <circle cx="59" cy="34" r="22" fill="#f49b52"/><path d="M-10 94Q49 38 101 103T242 81V145H-10Z" fill="#b5b26f"/>
+ <path d="M-10 140q15 -14 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V194H-10Z" fill="#306b7b"/>
+ <path d="M0 167q15 -14 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0" fill="none" stroke="#96cbbc" stroke-width="2" stroke-dasharray="4 4"/>
+ <use href="#cottage" transform="translate(47 122) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(119 66) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(191 122) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(119 178) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(15 178) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(223 178) rotate(0) scale(0.55)"/>
+ <path d="M12 157L44 101 116 45 188 101 220 157H12M44 101H188L116 157Z" fill="none" stroke="#74432b" stroke-width="1.5" stroke-dasharray="4 4"/>
+ <use href="#bell" transform="translate(116 24) rotate(4) scale(0.54)"/>
+ <path d="M116 157L44 101" stroke="#de412c" stroke-width="6"/>
+ 
+ 
+ <circle cx="44" cy="101" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="116" cy="45" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="188" cy="101" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="116" cy="157" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="12" cy="157" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="220" cy="157" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/>
+ <use href="#pip" transform="translate(42 79) rotate(0) scale(0.264)"/>
+ <g transform="translate(44 101)"><path d="M1 1L44 30Q49 27 44 25Z" fill="#fff2bc" stroke="#6f4126" stroke-width="1.3"/><path d="M42 27 Q18 45 12 24 T0 0" fill="none" stroke="#de412c" stroke-width="3"/></g>
+ <g transform="translate(77 127) rotate(218)"><path d="M-6 -6L3 0L-6 6" stroke="#231d27" stroke-width="7" fill="none"/><path d="M-6 -6L3 0L-6 6" stroke="#fff6dc" stroke-width="4" fill="none"/></g>
+ <rect x="-9" y="-12" width="250" height="206" fill="url(#linen)"/>
+ </svg><figcaption><h3>01 &nbsp; Front</h3>From the bottom roof, click the star roof above and left. A red bridge carries Pip up.</figcaption></figure><figure><svg viewBox="-9 -12 250 206" role="img" aria-label="Gold thread runs from Pip to the top bell, moving the needle alone.">
+ <rect x="-9" y="-12" width="250" height="206" fill="#1d4054"/>
+ <use href="#glint" transform="translate(149 35) rotate(0) scale(0.54)"/><use href="#glint" transform="translate(22 49) rotate(0) scale(0.6)"/><use href="#glint" transform="translate(201 68) rotate(0) scale(0.7)"/>
+ <path d="M-10 140q15 -14 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V194H-10Z" fill="#306b7b"/>
+ <path d="M0 167q15 -14 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0" fill="none" stroke="#96cbbc" stroke-width="2" stroke-dasharray="4 4"/>
+ <path d="M23 115v-14l21 -14 21 14v14Z" fill="none" stroke="#deb67b" stroke-width="1.6" stroke-dasharray="3 4"/><path d="M95 59v-14l21 -14 21 14v14Z" fill="none" stroke="#deb67b" stroke-width="1.6" stroke-dasharray="3 4"/><path d="M167 115v-14l21 -14 21 14v14Z" fill="none" stroke="#deb67b" stroke-width="1.6" stroke-dasharray="3 4"/><path d="M95 171v-14l21 -14 21 14v14Z" fill="none" stroke="#deb67b" stroke-width="1.6" stroke-dasharray="3 4"/><path d="M-9 171v-14l21 -14 21 14v14Z" fill="none" stroke="#deb67b" stroke-width="1.6" stroke-dasharray="3 4"/><path d="M199 171v-14l21 -14 21 14v14Z" fill="none" stroke="#deb67b" stroke-width="1.6" stroke-dasharray="3 4"/>
+ <path d="M12 157L44 101 116 45 188 101 220 157H12M44 101H188L116 157Z" fill="none" stroke="#e9c889" stroke-width="1.5" stroke-dasharray="4 4"/>
+ <use href="#bell" transform="translate(116 24) rotate(4) scale(0.54)"/>
+ <path d="M116 157L44 101" stroke="#de412c" stroke-width="6"/>
+ <path d="M44 101L116 45" stroke="#f6bd42" stroke-width="8"/>
+ 
+ <circle cx="44" cy="101" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="116" cy="45" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="188" cy="101" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="116" cy="157" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="12" cy="157" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="220" cy="157" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/>
+ <use href="#pip" transform="translate(42 79) rotate(0) scale(0.264)"/>
+ <g transform="translate(116 45)"><path d="M1 1L44 30Q49 27 44 25Z" fill="#fff2bc" stroke="#6f4126" stroke-width="1.3"/><path d="M42 27 Q18 45 12 24 T0 0" fill="none" stroke="#f6bd42" stroke-width="3"/></g>
+ <g transform="translate(81 72) rotate(-38)"><path d="M-6 -6L3 0L-6 6" stroke="#231d27" stroke-width="7" fill="none"/><path d="M-6 -6L3 0L-6 6" stroke="#fff6dc" stroke-width="4" fill="none"/></g>
+ <rect x="-9" y="-12" width="250" height="206" fill="url(#linen)"/>
+ </svg><figcaption><h3>02 &nbsp; Back</h3>Click the hole under the bell. Your needle climbs the gold thread. Pip waits.</figcaption></figure><figure><svg viewBox="-9 -12 250 206" role="img" aria-label="A red bridge down to Pip carries the mouse up.">
+ <rect x="-9" y="-12" width="250" height="206" fill="#ffdc97"/>
+ <circle cx="59" cy="34" r="22" fill="#f49b52"/><path d="M-10 94Q49 38 101 103T242 81V145H-10Z" fill="#b5b26f"/>
+ <path d="M-10 140q15 -14 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V194H-10Z" fill="#306b7b"/>
+ <path d="M0 167q15 -14 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0" fill="none" stroke="#96cbbc" stroke-width="2" stroke-dasharray="4 4"/>
+ <use href="#cottage" transform="translate(47 122) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(119 66) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(191 122) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(119 178) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(15 178) rotate(0) scale(0.55)"/><use href="#cottage" transform="translate(223 178) rotate(0) scale(0.55)"/>
+ <path d="M12 157L44 101 116 45 188 101 220 157H12M44 101H188L116 157Z" fill="none" stroke="#74432b" stroke-width="1.5" stroke-dasharray="4 4"/>
+ <use href="#bell" transform="translate(116 24) rotate(4) scale(0.54)"/>
+ <path d="M116 157L44 101" stroke="#de412c" stroke-width="6"/>
+ <path d="M44 101L116 45" stroke="#f6bd42" stroke-width="8"/>
+ <path d="M44 101L116 45" stroke="#de412c" stroke-width="5"/>
+ <circle cx="44" cy="101" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="116" cy="45" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="188" cy="101" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="116" cy="157" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="12" cy="157" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/><circle cx="220" cy="157" r="8" fill="#522d27" stroke="#fff0c8" stroke-width="3"/>
+ <use href="#pip" transform="translate(168 34) rotate(0) scale(0.24)"/>
+ <g transform="translate(44 101)"><path d="M1 1L44 30Q49 27 44 25Z" fill="#fff2bc" stroke="#6f4126" stroke-width="1.3"/><path d="M42 27 Q18 45 12 24 T0 0" fill="none" stroke="#de412c" stroke-width="3"/></g>
+ <g transform="translate(79 74) rotate(142)"><path d="M-6 -6L3 0L-6 6" stroke="#231d27" stroke-width="7" fill="none"/><path d="M-6 -6L3 0L-6 6" stroke="#fff6dc" stroke-width="4" fill="none"/></g>
+ <rect x="-9" y="-12" width="250" height="206" fill="url(#linen)"/>
+ </svg><figcaption><h3>03 &nbsp; Front</h3>Click Pip’s hole again. Sewing <em>down</em> from the bell makes a bridge that takes Pip <em>up</em>.</figcaption></figure>
+</div><p class="tip"><strong>Watch the thread.</strong> On the dark back, gold positions the needle for your next red bridge. Hover a lit hole and look for pink dashes. They show a possible next bridge that would carry a mouse.</p></section>
+<section><h2>Take a beat</h2>
+<p>Pick a glowing hole one dotted link away. Each link holds one stitch per side. Every stitch spends one beat and raises the flood. Save every mouse by the last beat. Think as long as you like between stitches.</p>
+<p style="margin-top:10px">Each mouse climbs one red bridge per beat, even on the back. At a fork it takes the newest uphill bridge. Mice can share a route. Sideways stitches move only the needle.</p></section>
+<section><h2>At the hoop</h2>
+<dl>
+<div><dt><kbd>Hover</kbd></dt><dd>Preview the next beat</dd></div><div><dt><kbd>Click / tap</kbd></dt><dd>Sew a lit hole</dd></div><div><dt><kbd>Arrows</kbd></dt><dd>Aim from the needle</dd></div><div><dt><kbd>[ &nbsp; ]</kbd></dt><dd>Cycle all lit holes</dd></div><div><dt><kbd>Enter</kbd></dt><dd>Sew the selected stitch</dd></div><div><dt><kbd>Space</kbd></dt><dd>Inspect or return for free</dd></div><div><dt><kbd>Z</kbd></dt><dd>Undo one stitch</dd></div><div><dt><kbd>R</kbd></dt><dd>Restart this hoop</dd></div><div><dt><kbd>H</kbd></dt><dd>Ask for a hint</dd></div><div><dt><kbd>M</kbd></dt><dd>Open the quilt</dd></div><div><dt><kbd>?</kbd></dt><dd>Read the field guide</dd></div><div><dt><kbd>S</kbd></dt><dd>Toggle sound</dd></div>
+</dl></section>
+<section class="part"><small>Beyond Bellweather</small><h2>The other side</h2>
+<div class="kit"><article><svg viewBox="0 -5 88 88" aria-hidden="true"><g fill="none" stroke="#fff1c5" stroke-width="2.4"><path d="M15 31q10 12 0 25M25 29l-9 -10m23 10l-3 -13m16 14l7 -15m5 17q16 -21 17 -2M26 49l-9 11m21 -9l-4 12m20 -14l7 12m6 -16q13 21 15 3"/></g><path d="M8 39Q50 12 69 39Q52 65 8 39" fill="#acc8cc" stroke="#172835" stroke-width="3"/><path d="M22 32v14M32 29v20M42 27v24" stroke="#183040" stroke-width="3"/><circle cx="60" cy="39" r="11" fill="#112939"/><circle cx="61" cy="34" r="3" fill="#fb6744"/><circle cx="61" cy="44" r="3" fill="#fb6744"/></svg><div><h3>Silverfish</h3><p>A bug bites the link it sits on before mice move. Sew that exact link in gold to catch it. Blue dots show other stops on its patrol.</p></div></article><article><svg viewBox="0 -5 88 88" aria-hidden="true"><circle cx="44" cy="39" r="26" fill="#48cbe0" stroke="#162b3f" stroke-width="3"/><circle cx="44" cy="39" r="20" fill="#1f97b3" stroke="#a8eee0" stroke-width="2.5"/><g fill="#11283d"><circle cx="37" cy="32" r="4"/><circle cx="51" cy="32" r="4"/><circle cx="37" cy="46" r="4"/><circle cx="51" cy="46" r="4"/></g></svg><div><h3>Drifting button</h3><p>The blue button moves one stop per beat. If it meets the needle, click the same hole to spend a beat and switch sides in place.</p></div></article><article><svg viewBox="0 -5 88 88" aria-hidden="true"><circle cx="44" cy="36" r="23" fill="#ffdf98" stroke="#64352c" stroke-width="4"/><circle cx="44" cy="36" r="13" fill="#4c2b26" stroke="#cc7d3c" stroke-width="2"/><path d="M19 50q9 13 20 14M49 64q13 -1 20 -14" stroke="#fff4cb" stroke-width="6" fill="none" stroke-linecap="round"/></svg><div><h3>Frayed hole</h3><p>Each departure tears away one white tick. After two, the hole closes to the needle. Mice can still cross the stitches you left there.</p></div></article></div>
+</section>
+<section><h2>When the thread tangles</h2><div class="duo">
+<div><h3>Work from above</h3><p>Can't reuse a gold link? Move sideways to a different roof. Try bringing the needle to the high end of the bridge you want. Mice can wait while you build a path ahead of them.</p></div>
+<div><h3>Ask for one stitch</h3><p>In the twelve village hoops, Hint can offer a single arrow if it finds a rescue from here. The full guide can rewind your stitches to show a perfect rescue. Choose End guide to take over.</p></div>
+</div></section>
+<section><h2>Stitch a village quilt</h2>
+<p>Each hoop saves after every stitch in the same browser, if local storage is available. Keep the file in place. Open the quilt to resume another hoop or replay one you finished. Each patch traces your thread.</p>
+<p style="margin-top:10px">For a <strong>perfect rescue</strong>, take mice through every star and meet the shorter stitch target. After the last bell, try <strong>The silver edge</strong>. Its three challenges require every star and offer clues instead of a guided route.</p></section>
+<footer><small>On the disk &nbsp; / &nbsp; Developer notes</small><p>I wanted the mess on the back of an embroidery hoop to matter as much as the picture. The hardest part was teaching a deliciously backwards move. To carry a mouse up, you often need to sew down. Gold thread gave the reverse its own job, and the pink preview grew out of watching how easily the next bridge disappeared in my head. I drew Pip, the village and the grain of the wood with canvas paths. A tiny repeating weave does most of the work of making it feel like cloth. Each saved patch is just a list of holes. Even the bell is a handful of oscillators.</p><small>Backstitch &nbsp; • &nbsp; Team Halftone</small></footer>
+</main></html>
