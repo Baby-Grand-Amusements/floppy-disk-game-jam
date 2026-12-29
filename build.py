@@ -51,7 +51,7 @@ def build():
         folder = Path("games") / team
         for f in ["index.html", "cover.svg", "manual.html", "notes.txt"]:
             stage(folder / f)
-        # The submitted game stays unchanged in git. Include the license in every download.
+        # The game stays unchanged in git. Include the license in every download.
         entry = SITE / folder / "index.html"
         notice = ("\n<!--\nMIT applies to original code only. Artwork, character designs, music, "
                   "recordings, story and dialogue are excluded. See NOTICE.md.\n\n"
