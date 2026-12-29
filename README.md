@@ -28,6 +28,19 @@ Each complete offline HTML build had to fit the **1,457,664 usable bytes** on a 
 
 The second challenge was sustaining 30–45 minutes of play. Scripted playtests measured progression, route times and retries. Follow-up play showed that some games were difficult to understand and the collection fell short of demonstrating sustained interest. The original scorecards are preserved. Playtime figures in the developer notes are estimates.
 
+## Scoreboards
+
+Two of the games got public scoreboards after the jam, for today, this week and all time. Six Feet Downhill has the fastest time for each of its 27 crossings, and Thar She Blows Back! for each of its 12 hunts, with another for its Black Tide. Only a hunt sailed in one go counts.
+
+- **A name is optional.** Choose **Skip** and your time stays on your device.
+- **Everyone can see your name and times**, so don't use your full name. **Change name** beside your result also lets you remove all your scores.
+- **One name works in every game** on this site that shares these scoreboards.
+- **The games play the same without a connection.** A round that started online and couldn't be posted is sent the next time you open that game, if that is within a day.
+
+Each of the two games contacts `scores.shwimp.dev` when it shows a scoreboard, starts a round or posts a time. If you choose a name, the service stores that name, your best scores, and your rounds from the last 7 days. It also keeps a scrambled fingerprint of your network and browser type for 30 days, to limit spam and to recognize you if you clear your browser. It never stores your network address.
+
+The scoreboards are [Scorecade](https://github.com/dills122/scorecade), which is part of each game's one file. Both still fit on a floppy, and so does the 8-in-1.
+
 ## Play offline
 
 Download the [8-in-1 HTML](https://dills122.github.io/floppy-disk-game-jam/downloads/The-Other-Side-8-in-1.html) with **Save link as** or grab the [complete ZIP](https://dills122.github.io/floppy-disk-game-jam/downloads/Floppy-Disk-Jam.zip). Open the HTML in a modern browser. For the ZIP, extract the folder first and open its index.html. Progress depends on browser storage.
